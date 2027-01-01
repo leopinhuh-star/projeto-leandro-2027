@@ -1,0 +1,18 @@
+{
+  "name": "Projeto 2027",
+  "short_name": "Projeto 2027",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3ef",
+  "theme_color": "#185c45",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
